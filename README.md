@@ -52,6 +52,7 @@ How to reach me ? See my [ePortolio](http://www.guewen-marechal.ovh:8080/)
 ![JSON](https://img.shields.io/badge/JSON-8a8484?style=flat-square&logo=json&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-d12b1f?style=flat-square&logo=redis&logoColor=white)
+![Redis](https://img.shields.io/badge/R-2168BA?style=flat-square&logo=r&logoColor=white)
 ### 📦 Tools
 ![Apache](https://img.shields.io/badge/Apache-ce1c2c?style=flat-square&logo=apache&logoColor=white)
 ![Maven](https://img.shields.io/badge/Maven-ce1c2c?style=flat-square&logo=maven&logoColor=white)
